@@ -1,0 +1,11 @@
+* { margin:0; padding:0; box-sizing:border-box; }
+body { background:#000; color:#fff; font-family:sans-serif; }
+.site-header { text-align:center; padding:2rem 0; }
+.site-header .logo img { width:80px; filter:invert(100%); }
+.tagline { font-size:1.2rem; color:#ccc; }
+.content { max-width:1200px; margin:auto; padding:1rem; }
+.game-carousel { overflow-x:auto; white-space:nowrap; margin-bottom:2rem; }
+.game-carousel .game-card { display:inline-block; width:200px; margin:0 1rem; cursor:pointer; text-align:center; }
+.game-carousel .game-card img { width:100%; border:2px solid #fff; }
+.game-embed iframe { width:100%; height:600px; border:none; }
+.site-footer { text-align:center; padding:1rem 0; color:#666; }
